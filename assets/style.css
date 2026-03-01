@@ -1,0 +1,155 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: #111;
+  background-color: #f2f4f7;
+  background-image: url('train.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 90%;
+  max-width: 960px;
+  background: rgba(200,200,200,0.80);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 20px 30px;
+  margin: 2rem auto;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #0078d7;
+  margin: 0.5rem 0 1rem;
+}
+
+.search-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.input-group label {
+  font-weight: bold;
+}
+
+select, .btn, input[type="date"] {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 250px;
+  background: #fff;
+}
+
+.btn {
+  background: #0078d7;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #005fa3;
+}
+
+.swap-btn {
+  padding: 8px 12px;
+  margin: 0 8px;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.swap-btn:hover {
+  background: #f1f5f9;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #0078d7;
+  color: #fff;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.search-row .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.search-row .swap-btn {
+  align-self: flex-end;
+  margin-bottom: 10px; 
+}
+
+@media (max-width: 600px) {
+  .search-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .search-row .input-group,
+  .search-row select,
+  .search-row input[type="date"] {
+    width: 100%;
+  }
+  .container {
+    padding: 16px;
+    margin: 1rem auto;
+  }
+}
